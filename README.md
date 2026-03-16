@@ -10,10 +10,15 @@ The analysis helps identify top performing songs, most popular artists, song dur
 The main objectives of this project are:
 
 • Analyze Spotify music dataset using SQL queries
+
 • Identify top performing songs and artists
+
 • Understand popularity trends in music
+
 • Analyze song duration and popularity relationship
+
 • Compare explicit and non-explicit songs
+
 • Generate insights useful for music trend analysis
 
 ## Dataset Description
@@ -21,14 +26,23 @@ The main objectives of this project are:
 The dataset contains information about songs available on Spotify such as:
 
 • Date
+
 • Song Name
+
 • Artist
+
 • Popularity Score
+
 • Song Duration
+
 • Album Type
+
 • Total Tracks in Album
+
 • Release Date
+
 • Explicit Content Indicator
+
 • Album Cover URL
 
 ## Technologies Used
@@ -36,8 +50,11 @@ The dataset contains information about songs available on Spotify such as:
 This project uses the following tools:
 
 • MySQL
+
 • SQL Queries
+
 • MySQL Workbench
+
 • CSV Dataset
 
 ## Project Workflow
@@ -82,7 +99,9 @@ Example:
 Data preprocessing steps included:
 
 • Converting date columns into proper date format
+
 • Handling inconsistent date formats
+
 • Preparing the dataset for analysis
 
 Example:
@@ -98,11 +117,17 @@ Multiple SQL queries were written to analyze the dataset.
 Some important analysis includes:
 
 • Top performing songs
+
 • Most popular artists
+
 • Average song duration
+
 • Explicit vs Non-explicit songs
+
 • Album type distribution
+
 • Songs released per year
+
 • Artist song frequency
 
 Example query:
@@ -123,9 +148,13 @@ Example query:
 Some important insights from the analysis:
 
 • Certain artists appear frequently in the Top 50 global charts
+
 • Songs with medium duration often show higher popularity
+
 • Explicit songs make up a noticeable portion of popular tracks
+
 • Album releases vary significantly across years
+
 • Some artists dominate the charts with multiple songs
 
 Project Structure
@@ -133,13 +162,15 @@ Project Structure
 Spotify-Data-Analysis
 
 • Spotify_Analysis.sql
+
 • Top-50-world.csv
+
 • README.md
 
 ## How to Run This Project
 1 Clone the Repository
 
-    git clone https://github.com/your-username/spotify-data-analysis.git
+    https://github.com/your-username/spotify-data-analysis.git
 
 2 Open MySQL Workbench
 
@@ -162,8 +193,11 @@ Future Improvements
 Possible future enhancements include:
 
 • Building Power BI dashboard for music analysis
+
 • Creating visualizations for music trends
+
 • Performing advanced SQL analytics
+
 • Applying machine learning to predict song popularity
 
 Author
