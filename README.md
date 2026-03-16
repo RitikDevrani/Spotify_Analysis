@@ -200,10 +200,10 @@ Possible future enhancements include:
 
 • Applying machine learning to predict song popularity
 
-Author
+## Author
 
-Ritik Devrani
+• Ritik Devrani
 
-Diploma in Computer Science
+• Diploma in Computer Science
 
-BCA (IGNOU)
+• BCA (IGNOU)
